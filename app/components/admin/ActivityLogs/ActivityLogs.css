@@ -1,0 +1,102 @@
+.export-btn {
+    padding: 0.625rem 1.25rem;
+    background-color: #003478;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.filter-container {
+    margin-bottom: 1.5rem;
+    position: relative;
+}
+
+.filter-input {
+    width: 100%;
+    padding: 10px 10px 10px 40px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.filter-icon {
+    position: absolute;
+    left: 12px;
+    top: 12px;
+    color: #888;
+}
+
+.table-wrapper {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.logs-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.9rem;
+}
+
+.logs-table th {
+    border-bottom: 1px solid #eee;
+    background-color: #f9f9f9;
+    padding: 12px 16px;
+    text-align: left;
+    color: #555;
+    font-weight: 600;
+}
+
+.logs-table td {
+    border-bottom: 1px solid #eee;
+    padding: 12px 16px;
+}
+
+.user-col {
+    font-weight: 600;
+    color: #1565C0;
+}
+
+.action-badge {
+    background-color: #f5f5f5;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-family: monospace;
+}
+
+.details-col {
+    max-width: 400px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #666;
+}
+
+.status-text {
+    font-weight: 600;
+}
+
+.status-text.success {
+    color: green;
+}
+
+.status-text.failed {
+    color: red;
+}
+
+.no-data {
+    padding: 2rem;
+    text-align: center;
+    color: #888;
+}
+
+.loading {
+    padding: 2rem;
+    text-align: center;
+    color: #666;
+}

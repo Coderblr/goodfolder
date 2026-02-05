@@ -1,0 +1,106 @@
+.viewContainer {
+    padding: 2rem;
+    color: rgb(0, 0, 0);
+    min-height: 100%;
+}
+
+.header {
+    margin-bottom: 2rem;
+}
+
+.title {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    color: #174dff;
+}
+
+.searchBox {
+    display: flex;
+    gap: 1rem;
+    background: rgba(255, 0, 0, 0.027);
+    padding: 0.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.945);
+    margin-bottom: 2rem;
+    max-width: 600px;
+}
+
+.input {
+    flex: 1;
+    background: transparent;
+    border: none;
+    padding: 0.75rem 1rem;
+    color: rgb(0, 0, 0);
+    outline: none;
+    font-size: 1rem;
+}
+
+.searchButton {
+    background: #3b82f6;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 0 1.5rem;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.2s;
+}
+
+.searchButton:hover {
+    background: #acaaffc4;
+}
+
+.resultCard {
+    background: rgba(0, 0, 0, 0.03);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    padding: 2rem;
+}
+
+.errorCode {
+    font-size: 2rem;
+    color: #3b82f6;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.section {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    display: block;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #ff0000;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.5rem;
+}
+
+.value {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+
+.solutionBox {
+    background: rgba(16, 185, 129, 0.1);
+    border-left: 4px solid #10b981;
+    padding: 1rem;
+    border-radius: 4px;
+}
+
+.notFound {
+    padding: 2rem;
+    text-align: center;
+    color: #ef4444;
+}
+
+.notFound h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+}
